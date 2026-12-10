@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "draftId": "senac-sc-160487",
+    "createdAt": "2026-12-10",
+    "botRunId": "48459405179",
+    "sourceUrl": "https://portal.sc.senac.br/curso/160487/palhoca/condutor-ambiental-local",
+    "confidence": "high",
+    "notes": "Turma: FACULDADE SENAC PALHOÇA. Revisar requisitos CadÚnico/renda."
+  },
+  "course": {
+    "id": "senac-sc-160487",
+    "slug": "senac-sc-160487",
+    "categorySlug": "educacao",
+    "format": "presencial",
+    "isFree": true,
+    "url": "https://portal.sc.senac.br/curso/160487/palhoca/condutor-ambiental-local",
+    "sourceUrl": "https://portal.sc.senac.br/cursos-gratuitos",
+    "tags": [
+      "senac",
+      "gratuito",
+      "presencial",
+      "turismo-hospitalidade-e-lazer"
+    ],
+    "translations": {
+      "pt": {
+        "title": "Condutor Ambiental Local",
+        "summary": "Formar profissionais com competências para atuar em seu campo de trabalho, com foco em resultados. Objetivos Específicos Promover o protagonismo do aluno por meio de situações de aprendizagem, que articulem e mobilizem conhecimentos, habilidades, atitudes e valores, incentivando a resolução de problemas, a criatividade",
+        "institution": "SENAC SC — Palhoça"
+      },
+      "es": {
+        "title": "Condutor Ambiental Local",
+        "summary": "Formar profissionais com competências para atuar em seu campo de trabalho, com foco em resultados. Objetivos Específicos Promover o protagonismo do aluno por meio de situações de a… (Información en portugués en el sitio oficial.)",
+        "institution": "SENAC SC — Palhoça"
+      }
+    }
+  }
+}
